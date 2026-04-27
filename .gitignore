@@ -1,0 +1,14 @@
+.env
+backend/.env
+__pycache__/
+*.py[cod]
+.Python
+.venv/
+venv/
+env/
+node_modules/
+.DS_Store
+.streamlit/secrets.toml
+backend/exports/
+backend/output/
+backend/report.pptx

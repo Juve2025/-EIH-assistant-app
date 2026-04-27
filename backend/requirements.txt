@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+requests
+reportlab
+python-dotenv
+python-pptx
+python-docx
